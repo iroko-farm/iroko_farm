@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Farm Fresh Eggs | Iroko Farm</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+:root{
+--primary:#012b5b;
+--secondary:#f58220;
+--light:#fff;
+--gray:#f5f5f5;
+}
+
+body{
+background:#fff;
+}
+
+.container{
+width:90%;
+max-width:1200px;
+margin:auto;
+}
+
+/* Header */
+
+header{
+background:var(--primary);
+padding:20px 0;
+}
+
+.nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo{
+font-size:30px;
+font-weight:700;
+color:white;
+}
+
+.logo span{
+color:var(--secondary);
+}
+
+.back-btn{
+text-decoration:none;
+color:white;
+background:var(--secondary);
+padding:10px 20px;
+border-radius:5px;
+}
+
+/* Hero */
+
+.hero{
+height:70vh;
+
+background:
+linear-gradient(
+rgba(1,43,91,.75),
+rgba(1,43,91,.75)
+),
+
+url('https://images.unsplash.com/photo-1582722872445-44dc5f7e3c8f?auto=format&fit=crop&w=1600&q=80');
+
+background-size:cover;
+background-position:center;
+
+display:flex;
+align-items:center;
+color:white;
+}
+
+.hero-content{
+max-width:650px;
+}
+
+.hero h1{
+font-size:60px;
+margin-bottom:20px;
+color: blueviolet
+}
+
+/* Product Details */
+
+.product-section{
+padding:80px 0;
+}
+
+.product-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:50px;
+align-items:center;
+}
+
+.product-grid img{
+width:100%;
+border-radius:10px;
+}
+
+.price{
+font-size:32px;
+color:var(--secondary);
+font-weight:700;
+margin:20px 0;
+}
+
+.btn{
+display:inline-block;
+background:var(--secondary);
+color:white;
+padding:15px 30px;
+text-decoration:none;
+border-radius:5px;
+font-weight:600;
+}
+
+/* Benefits */
+
+.benefits{
+background:var(--gray);
+padding:80px 0;
+}
+
+.benefits h2{
+text-align:center;
+margin-bottom:40px;
+color:var(--primary);
+}
+
+.benefit-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.benefit{
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+/* Pricing */
+
+.pricing{
+padding:80px 0;
+}
+
+.pricing h2{
+text-align:center;
+color:var(--primary);
+margin-bottom:40px;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+}
+
+table th{
+background:var(--primary);
+color:white;
+padding:15px;
+}
+
+table td{
+padding:15px;
+border:1px solid #ddd;
+text-align:center;
+}
+
+/* CTA */
+
+.cta{
+background:var(--primary);
+padding:80px 20px;
+text-align:center;
+color:white;
+}
+
+.cta h2{
+margin-bottom:20px;
+}
+
+footer{
+background:black;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:40px;
+color: #f58220;
+}
+
+.product-grid{
+grid-template-columns:1fr;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<header>
+<div class="container nav">
+
+<div class="logo">
+<span>IROKO</span> FARM
+</div>
+
+<a href="index.html" class="back-btn">
+← Back Home
+</a>
+
+</div>
+</header>
+
+<section class="hero">
+
+<div class="container hero-content">
+
+<h1>Farm Fresh Eggs</h1>
+
+<p>
+Freshly collected, hygienically packaged and delivered directly from Iroko Farm.
+</p>
+
+</div>
+
+</section>
+
+<section class="product-section">
+
+<div class="container">
+
+<div class="product-grid">
+
+<img src="https://images.unsplash.com/photo-1502741338009-cac2772e18bc?auto=format&fit=crop&w=1000&q=80">
+
+<div>
+
+<h2>Premium Quality Eggs</h2>
+
+<p>
+Our eggs are produced from healthy birds raised under strict biosecurity and nutritional standards.
+</p>
+
+<div class="price">
+₦6,500 / Crate
+</div>
+
+<a href="#" class="btn">
+Order Now
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="benefits">
+
+<div class="container">
+
+<h2>Why Choose Our Eggs?</h2>
+
+<div class="benefit-grid">
+
+<div class="benefit">
+<h3>Rich in Protein</h3>
+<p>Excellent source of quality protein.</p>
+</div>
+
+<div class="benefit">
+<h3>Farm Fresh Daily</h3>
+<p>Collected and supplied daily.</p>
+</div>
+
+<div class="benefit">
+<h3>Healthy Birds</h3>
+<p>Produced from properly managed layers.</p>
+</div>
+
+<div class="benefit">
+<h3>Bulk Supply</h3>
+<p>Available for hotels, restaurants and distributors.</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="pricing">
+
+<div class="container">
+
+<h2>Current Pricing</h2>
+
+<table>
+
+<tr>
+<th>Package</th>
+<th>Quantity</th>
+<th>Price</th>
+</tr>
+
+<tr>
+<td>1 Crate</td>
+<td>30 Eggs</td>
+<td>₦6,500</td>
+</tr>
+
+<tr>
+<td>10 Crates</td>
+<td>300 Eggs</td>
+<td>₦63,000</td>
+</tr>
+
+<tr>
+<td>50 Crates</td>
+<td>1500 Eggs</td>
+<td><a href="https://wa.link/tag117">Contact Us</a></td>
+</tr>
+
+</table>
+
+</div>
+
+</section>
+
+<section class="cta">
+
+<h2>Ready to Place an Order?</h2>
+
+<p>
+Get fresh eggs delivered directly from our farm.
+</p>
+
+<br>
+
+<a href="https://wa.me/+2348030707332" class="btn">
+
+Contact Sales Team
+</a>
+
+</section>
+
+<footer>
+© 2026 Finest Touch Services Limited (Iroko Farm)
+</footer>
+
+</body>
+</html>
